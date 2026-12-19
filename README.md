@@ -58,7 +58,8 @@ I'm currently focused on computer vision with MediaPipe and on strengthening my 
 
 ## 📫 Connect
 
-- LinkedIn: [PUT-LINKEDIN-LINK-HERE](PUT-LINKEDIN-LINK-HERE)
+mehrzadmo586@gmail.com
+
 
 ---
 
