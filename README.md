@@ -44,15 +44,7 @@ I'm currently focused on computer vision with MediaPipe and on strengthening my 
 | Python (Basic) | HackerRank | [Link](PUT-HACKERRANK-LINK-HERE) (ID: 1112059A1FD1) |
 | Python | Kaggle | [Link](PUT-KAGGLE-LINK-HERE) |
 | Intro to Programming | Kaggle | [Link](PUT-KAGGLE-LINK-HERE) |
-| Python Programming | Faradars | [Link](https://faradars.org/verify/9C2B76CA) |
-| Practical Applications of Python | Faradars | [Link](https://faradars.org/verify/81291FD6) |
-| Python Libraries for Machine Learning | Faradars | [Link](https://faradars.org/verify/1A120EB0) |
-| Datetime in Python | Faradars | [Link](https://faradars.org/verify/2ECC1746) |
-| Programming Fundamentals, Commands & Data | Faradars | [Link](https://faradars.org/verify/4DFBD647) |
-| Cryptocurrency Fundamentals | Faradars | [Link](https://faradars.org/verify/D5DD2598) |
-| Microsoft Excel | Faradars | [Link](https://faradars.org/verify/19051946) |
-| Microsoft Word | Faradars | [Link](https://faradars.org/verify/994DCEA4) |
-| Microsoft PowerPoint | Faradars | [Link](https://faradars.org/verify/64DF922C) |
+
 
 ---
 
