@@ -1,4 +1,4 @@
-# Hi, I'm Seyed Mehrzad Mohammadi 👋
+# Hi, I'm  Mehrzad Mohammadi 👋
 
 ### Python | Machine Learning & Computer Vision
 
