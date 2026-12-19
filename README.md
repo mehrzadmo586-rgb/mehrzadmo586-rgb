@@ -12,7 +12,7 @@ I'm currently focused on computer vision with MediaPipe and on strengthening my 
 
 - 🥇 **Top project of Tehran Province**, Provincial Innovation & Technology Exhibition (Dec 2025): an AI model that translates sign language into text
 - 🇮🇷 **National selection**, Programming category, Kharazmi Youth Festival 2025–2026
-- 🥈 **2nd place**, Coding Challenge by Iran CodeCraft Association (2026)
+
 
 ---
 
