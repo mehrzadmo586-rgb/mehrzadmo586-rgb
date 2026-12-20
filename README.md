@@ -33,6 +33,7 @@ I'm currently focused on computer vision with MediaPipe and on strengthening my 
 **Languages & Core:** Python · Programming Fundamentals · Data Structures · Datetime
 **Data & ML:** NumPy · Pandas · Machine Learning (Python libraries)
 **Computer Vision:** Image Processing · MediaPipe
+**Artificial Intelligence**
 **Other:** Cryptocurrency Fundamentals · Microsoft Excel, Word & PowerPoint
 
 ---
