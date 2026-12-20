@@ -59,9 +59,9 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 | Certification | Issuing Organization | Verification |
 |:---|:---|:---|
-| Python (Basic) | HackerRank | [Verify Certificate]((https://www.hackerrank.com/certificates/iframe/1112059a1fd1)) — ID: 1112059A1FD1 |
-| Python | Kaggle | [Verify Certificate]((https://www.kaggle.com/learn/certification/mehrzad18mo/python)) |
-| Intro to Programming | Kaggle | [Verify Certificate]((https://www.kaggle.com/learn/certification/mehrzad18mo/intro-to-programming)) |
+| Python (Basic) | HackerRank | [Verify Certificate]([(https://www.hackerrank.com/certificates/iframe/1112059a1fd1)]) — ID: 1112059A1FD1 |
+| Python | Kaggle | [Verify Certificate]([(https://www.kaggle.com/learn/certification/mehrzad18mo/python)]) |
+| Intro to Programming | Kaggle | [Verify Certificate]([(https://www.kaggle.com/learn/certification/mehrzad18mo/intro-to-programming)]) |
 
 ---
 
