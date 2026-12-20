@@ -1,62 +1,73 @@
-# Hi, I'm  Mehrzad Mohammadi 👋
+# Mehrzad Mohammadi
 
-### Python | Machine Learning & Computer Vision
+### Python | Machine Learning | Data Science | Computer Vision | Artificial Intelligence
 
-I'm a student from Iran who enjoys building practical things with Python, especially in machine learning and computer vision. I like turning ideas into working projects, from sign-language recognition to hand tracking.
+I'm a student from Iran with a strong interest in Python development, Machine Learning, Data Science, and Computer Vision.
 
-I'm currently focused on computer vision with MediaPipe and on strengthening my machine learning foundations.
+I enjoy building practical applications and transforming ideas into working projects, particularly in the fields of Artificial Intelligence and Computer Vision. My projects include sign language recognition, real-time hand tracking, and data analysis.
 
----
-
-## 🏆 Highlights
-
-- 🥇 **Top project of Tehran Province**, Provincial Innovation & Technology Exhibition (Dec 2025): an AI model that translates sign language into text
-- 🇮🇷 **National selection**, Programming category, Kharazmi Youth Festival 2025–2026
-
+Currently, I'm focused on developing my Computer Vision skills using MediaPipe while strengthening my foundations in Machine Learning.
 
 ---
 
-## 📂 Featured Projects
+## 🏆 Achievements & Recognition
 
-| Project | Description | Tech |
-|---|---|---|
-| [Sign-Language-to-Text](https://github.com/YOUR-USERNAME/REPO-NAME) | AI model that converts sign language into text | Python, MediaPipe, ML |
-| [Hand-Tracking-Demo](https://github.com/YOUR-USERNAME/REPO-NAME) | Real-time hand landmark detection from webcam | Python, MediaPipe, OpenCV |
-| [Data-Analysis-Project](https://github.com/YOUR-USERNAME/REPO-NAME) | Exploratory analysis of a public dataset | Python, Pandas, NumPy |
-
-> More projects coming soon.
+- 🥇 **Top Project of Tehran Province** — Provincial Innovation & Technology Exhibition (December 2025), for an AI-powered Sign Language-to-Text Translation project.
+- 🇮🇷 **National Selection** — Programming Category, Kharazmi Youth Festival 2025–2026.
 
 ---
 
-## 🛠️ Skills
+## 💻 Featured Projects
 
-**Languages & Core:** Python · Programming Fundamentals · Data Structures · Datetime
+| Project | Description | Technologies |
+|:---|:---|:---|
+| [Sign-Language-to-Text](https://github.com/YOUR-USERNAME/REPO-NAME) | An AI model designed to translate sign language into text. | Python, MediaPipe, ML |
+| [Hand-Tracking-Demo](https://github.com/YOUR-USERNAME/REPO-NAME) | Real-time hand landmark detection using a webcam. | Python, MediaPipe, OpenCV |
+| [Data-Analysis-Project](https://github.com/YOUR-USERNAME/REPO-NAME) | Exploratory data analysis of a public dataset. | Python, Pandas, NumPy |
 
-**Data & ML:** NumPy · Pandas · Machine Learning (Python libraries)
+*More projects coming soon.*
 
-**Computer Vision:** Image Processing · MediaPipe
+---
+
+## 🛠️ Technical Skills
+
+**Programming & Core Concepts**
+- Python
+- Programming Fundamentals
+- Data Structures
+- Datetime
+
+**Data Science & Machine Learning**
+- NumPy
+- Pandas
+- Machine Learning (Python Libraries)
+
+**Computer Vision**
+- Image Processing
+- MediaPipe
 
 **Artificial Intelligence**
+- Artificial Intelligence Fundamentals
 
-**Other:** Cryptocurrency Fundamentals · Microsoft Excel, Word & PowerPoint
+**Other Skills**
+- Cryptocurrency Fundamentals
+- Microsoft Excel, Word & PowerPoint
 
 ---
 
 ## 🎓 Certifications
 
-| Certification | Issuer | Verify |
-|---|---|---|
-| Python (Basic) | HackerRank | [Link](PUT-HACKERRANK-LINK-HERE) (ID: 1112059A1FD1) |
-| Python | Kaggle | [Link](PUT-KAGGLE-LINK-HERE) |
-| Intro to Programming | Kaggle | [Link](PUT-KAGGLE-LINK-HERE) |
-
+| Certification | Issuing Organization | Verification |
+|:---|:---|:---|
+| Python (Basic) | HackerRank | [Verify Certificate](PUT-HACKERRANK-LINK-HERE) — ID: 1112059A1FD1 |
+| Python | Kaggle | [Verify Certificate](PUT-KAGGLE-LINK-HERE) |
+| Intro to Programming | Kaggle | [Verify Certificate](PUT-KAGGLE-LINK-HERE) |
 
 ---
 
-## 📫 Connect
+## 📫 Contact & Connect
 
-mehrzadmo586@gmail.com
-
+**Email:** mehrzadmo586@gmail.com
 
 ---
 
