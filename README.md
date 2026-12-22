@@ -2,7 +2,7 @@
 
 ### Python | Machine Learning | Data Science | Computer Vision | Artificial Intelligence
 
-I'm a student from Iran with a strong interest in Python development, Machine Learning, Data Science, and Computer Vision.
+I'm a student from Iran with a strong interest in Python development, Machine Learning, Data Science,SQL,FastAPI, and Computer Vision.
 
 I enjoy building practical applications and transforming ideas into working projects, particularly in the fields of Artificial Intelligence and Computer Vision. My projects include sign language recognition, real-time hand tracking, and data analysis.
 
