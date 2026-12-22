@@ -10,14 +10,14 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 ---
 
-## 🏆 Achievements & Recognition
+## Achievements & Recognition
 
-- 🥇 **Top Project of Tehran Province** — Provincial Innovation & Technology Exhibition (December 2025), for an AI-powered Sign Language-to-Text Translation project.
+-  **Top Project of Tehran Province** — Provincial Innovation & Technology Exhibition (December 2025), for an AI-powered Sign Language-to-Text Translation project.
 - 🇮🇷 **National Selection** — Programming Category, Kharazmi Youth Festival 2025–2026.
 
 ---
 
-## 💻 Featured Projects
+##  Featured Projects
 
 | Project | Description | Technologies |
 |:---|:---|:---|
@@ -29,7 +29,7 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming & Core Concepts**
 - Python
@@ -55,7 +55,7 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 ---
 
-## 🎓 Certifications
+##  Certifications
 
 
 
@@ -69,7 +69,7 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 ---
 
-## 📫 Contact & Connect
+##  Contact & Connect
 
 **Email:** mehrzadmo586@gmail.com
 
