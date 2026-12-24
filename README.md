@@ -21,7 +21,7 @@ Currently, I'm focused on developing my Computer Vision skills using MediaPipe w
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| [Sign-Language-to-Text](https://github.com/YOUR-USERNAME/REPO-NAME) | An AI model designed to translate sign language into text. | Python, MediaPipe, ML |
+| [Sign Language Recognition]([https://github.com/YOUR-USERNAME/REPO-NAME](https://github.com/mehrzadmo586-rgb/Sign-Language-Recognition?utm_source=chatgpt.com)) | An AI model designed to translate sign language into text. | Python, MediaPipe, ML |
 | [Hand-Tracking-Demo](https://github.com/YOUR-USERNAME/REPO-NAME) | Real-time hand landmark detection using a webcam. | Python, MediaPipe, OpenCV |
 | [Data-Analysis-Project](https://github.com/YOUR-USERNAME/REPO-NAME) | Exploratory data analysis of a public dataset. | Python, Pandas, NumPy |
 
